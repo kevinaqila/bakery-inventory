@@ -2,6 +2,8 @@
 
 A modern, full-stack web application for managing bakery inventory, transactions, and operations. Built with **Laravel 12**, **Vue 3**, **Inertia.js**, and **Tailwind CSS**.
 
+🔗 **Live Demo:** https://bakery-inventory-672533f7c94c.herokuapp.com
+
 ---
 
 ## 👤 Demo Credentials
@@ -53,7 +55,7 @@ A modern, full-stack web application for managing bakery inventory, transactions
 ## 🛠️ Tech Stack
 
 ### Backend
-- **Laravel 11** - Modern PHP framework
+- **Laravel 12** - Modern PHP framework
 - **PostgreSQL/SQLite** - Database
 - **Eloquent ORM** - Database abstraction
 - **Inertia.js** - Server-side rendering
@@ -68,7 +70,7 @@ A modern, full-stack web application for managing bakery inventory, transactions
 ### Tools & DevOps
 - **Vite** - Lightning-fast build tool
 - **Git** - Version control
-- **Vercel** - Cloud deployment
+- **Heroku & Heroku Postgres** - Cloud deployment & managed PostgreSQL
 
 ---
 
