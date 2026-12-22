@@ -11,7 +11,7 @@
 
 Full-stack web application for managing bakery inventory, stock movements, and point-of-sale transactions. Built with Laravel 12, Vue 3, Inertia.js, TypeScript, Tailwind CSS, and PostgreSQL.
 
-**Live Demo:** https://bakery-inventory-672533f7c94c.herokuapp.com
+**Live Demo:** https://bakery-inventory-55bc903819ba.herokuapp.com
 
 ## Demo Accounts
 
